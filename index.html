@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt Library | کتابخانه پرامپت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="site" id="site" dir="rtl">
+
+    <header class="header">
+      <a href="#" class="brand">
+        <span class="brand-icon">✦</span>
+        <span>PROMPT<span class="brand-light">LIBRARY</span></span>
+      </a>
+
+      <nav class="navigation">
+        <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+        <a href="#library" data-fa="کتابخانه" data-en="Library">کتابخانه</a>
+        <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
+      </nav>
+
+      <button class="language-button" id="languageButton">EN</button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <span class="eyebrow">✦ YOUR AI CREATIVE HUB</span>
+
+        <h1 data-fa="ایده‌هات رو به واقعیت تبدیل کن."
+            data-en="Turn your ideas into reality.">
+          ایده‌هات رو به واقعیت تبدیل کن.
+        </h1>
+
+        <p data-fa="بهترین پرامپت‌های هوش مصنوعی برای ساخت تصاویر و ویدیوهای شگفت‌انگیز."
+           data-en="Discover powerful AI prompts for amazing images and videos.">
+          بهترین پرامپت‌های هوش مصنوعی برای ساخت تصاویر و ویدیوهای شگفت‌انگیز.
+        </p>
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search"
+            placeholder="دنبال چه پرامپتی هستی؟">
+        </div>
+
+        <div class="categories">
+          <button class="category active" data-category="all"
+            data-fa="همه" data-en="All">همه</button>
+          <button class="category" data-category="video"
+            data-fa="ویدیو" data-en="Video">ویدیو</button>
+          <button class="category" data-category="image"
+            data-fa="تصویر" data-en="Image">تصویر</button>
+          <button class="category" data-category="creative"
+            data-fa="خلاقانه" data-en="Creative">خلاقانه</button>
+        </div>
+      </section>
+
+      <section class="library" id="library">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">EXPLORE THE LIBRARY</span>
+            <h2 data-fa="پرامپت‌های منتخب"
+                data-en="Featured Prompts">پرامپت‌های منتخب</h2>
+          </div>
+          <span id="resultCount" class="result-count"></span>
+        </div>
+
+        <div class="prompt-grid" id="promptGrid"></div>
+      </section>
+
+      <section class="about" id="about">
+        <span class="eyebrow">ABOUT THE PROJECT</span>
+        <h2 data-fa="خلاقیت، بدون محدودیت"
+            data-en="Creativity without limits">
+          خلاقیت، بدون محدودیت
+        </h2>
+        <p data-fa="یک کتابخانه از پرامپت‌های کاربردی هوش مصنوعی برای تمام افرادی که دوست دارند خلاقانه‌تر خلق کنند."
+           data-en="A growing library of useful AI prompts for everyone who wants to create something amazing.">
+          یک کتابخانه از پرامپت‌های کاربردی هوش مصنوعی برای تمام افرادی که دوست دارند خلاقانه‌تر خلق کنند.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>PROMPT LIBRARY © 2026</span>
+      <span>MADE FOR CREATORS ✦</span>
+    </footer>
+  </div>
+
+  <div class="modal" id="promptModal">
+    <div class="modal-content">
+      <button class="close-button" id="closeModal">✕</button>
+      <div id="modalBody"></div>
+      <button class="copy-button" id="copyButton">کپی پرامپت</button>
+      <p class="copy-message" id="copyMessage"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
